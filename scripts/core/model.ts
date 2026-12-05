@@ -4,6 +4,7 @@ import { createClaudeInterruptJsonFile } from '../rules/claude-interrupt';
 import { createClaudeNewSessionJsonFile } from '../rules/claude-new-session';
 import { createClaudeOpenFolderJsonFile } from '../rules/claude-open-folder';
 import { createClaudeRedoJsonFile } from '../rules/claude-redo';
+import { createClaudeSearchJsonFile } from '../rules/claude-search';
 import { createClaudeTerminalJsonFile } from '../rules/claude-terminal';
 import { createFirefoxRedoJsonFile } from '../rules/firefox-redo';
 import { createKeychronB1ProJsonFile } from '../rules/keychron-b1-pro';
@@ -41,6 +42,7 @@ export enum KarabinerKeyCodes {
   F = 'f',
   T = 't',
   N = 'n',
+  P = 'p',
   C = 'c',
   TAB = 'tab',
   ANTISLASH = 'backslash',
@@ -78,6 +80,7 @@ export enum jsonFileNames {
   CLAUDE_INTERRUPT = 'claude-interrupt',
   NOTION_TAB = 'notion-tab',
   CLAUDE_REDO = 'claude-redo',
+  CLAUDE_SEARCH = 'claude-search',
 }
 
 // Fichier unique importé dans Karabiner-Elements : une seule section « Personal keys »
@@ -101,6 +104,7 @@ export const jsonFiles: Record<string, Karabiner> = {
   'claude-interrupt': createClaudeInterruptJsonFile(),
   'notion-tab': createNotionTabJsonFile(),
   'claude-redo': createClaudeRedoJsonFile(),
+  'claude-search': createClaudeSearchJsonFile(),
 };
 
 export type KarabinerRule = {
